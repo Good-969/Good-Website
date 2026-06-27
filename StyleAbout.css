@@ -1,0 +1,28 @@
+.judul1 {
+    margin-top: -50px;
+    font-size: 25px;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.isi2 {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+.desk1 {
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.desk2 {
+    width: 50%;
+    margin-top: 20px;
+}
+
+.desc {
+    margin-block: 20px;
+}

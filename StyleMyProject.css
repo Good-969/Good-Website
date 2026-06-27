@@ -1,0 +1,66 @@
+.judul{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 40px;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+div p {
+    color: white;
+}
+
+.isiProject{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    text-align: center;
+}
+
+.status {
+    margin-top: 20px;
+}
+
+.features {
+    margin-top: 10px;
+}
+
+.isi-desk {
+    border: 1px solid white;
+}
+
+div li {
+    color: white;
+    text-decoration: underline;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.Foot {
+    font-size: 18px;
+    font-family: "Silkscreen", sans-serif;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.Foot2 {
+    font-size: 15px;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 200;
+}
+
+.Foot3 {
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 200;
+    margin-top: 5px;
+    font-size: 10px;
+}
